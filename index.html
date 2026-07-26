@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        import { useState } from 'react';
+        function App(){
+            const[likes,setlikes]=useState(0);
+
+            function addlike(){
+                setlikes(likes+1);
+            }
+            return(
+                <div class="Container">
+                    <h1>Like Button</h1>
+                    <h2>❤ {likes}</h2>
+                    <button onclick={addlike}>Like</button>
+                </div>
+            );
+        }
+    </script>
+</body>
+</html>
